@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Japanese Walk Timer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <button id="startBtn" class="btn start-btn">START</button>
+            <button id="endBtn" class="btn end-btn">END</button>
+        </div>
+        <div class="sound-controls">
+            <label class="mute-toggle">
+                <input type="checkbox" id="muteToggle">
+                Mute voice
+            </label>
+            <div class="interval-control" aria-label="Interval selector">
+                <div class="segmented" id="intervalSegmented">
+                    <button class="segment" data-secs="30" type="button">30s</button>
+                    <button class="segment" data-secs="60" type="button">1 min</button>
+                    <button class="segment active" data-secs="180" type="button">3 min</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="timer-display">
+            <div class="current-timer" id="currentTimer">0:00</div>
+        </div>
+        
+        <div class="info-section">
+            <div class="lap-info">
+                <span class="lap-number" id="lapNumber">1</span>
+                <span class="lap-timer" id="lapTimer">00:00</span>
+            </div>
+        </div>
+        
+        <div class="total-timer" id="totalTimer">00:00:00</div>
+        
+        <div class="status-display">
+            <div class="phase-indicator" id="phaseIndicator">Ready to Start</div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
